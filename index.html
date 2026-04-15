@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PANKAJ</title>
+
+<link href="vendor/external_0.css" rel="stylesheet">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '26215168108125294');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=26215168108125294&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f172a;
+display:flex;
+justify-content:center;
+}
+
+/* WRAPPER */
+
+.wrapper{
+width:420px;
+min-height:850px;
+padding:30px 20px;
+text-align:center;
+color:white;
+position:relative;
+background:linear-gradient(180deg,#0f172a,#020617);
+}
+
+/* GRID BACKGROUND */
+
+.wrapper::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background-image:
+linear-gradient(rgba(0,255,200,0.05) 1px, transparent 1px),
+linear-gradient(90deg, rgba(0,255,200,0.05) 1px, transparent 1px);
+background-size:55px 55px;
+z-index:0;
+}
+
+.content{
+position:relative;
+z-index:2;
+}
+
+/* PROFILE */
+
+.profile{
+width:105px;
+height:105px;
+background:white;
+border-radius:24px;
+padding:8px;
+margin:auto;
+margin-bottom:15px;
+}
+
+.profile img{
+width:100%;
+height:100%;
+border-radius:16px;
+object-fit:cover;
+}
+
+/* TITLE */
+
+h1{
+color:#22c55e;
+letter-spacing:6px;
+font-size:30px;
+margin-bottom:4px;
+}
+
+.subtitle{
+font-size:17px;
+font-weight:500;
+}
+
+.subtext{
+font-size:13px;
+color:#94a3b8;
+margin-bottom:22px;
+}
+
+/* FEATURES */
+
+.features{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+margin-bottom:28px;
+}
+
+.box{
+background:rgba(255,255,255,0.05);
+padding:12px;
+border-radius:16px;
+backdrop-filter:blur(8px);
+border:1px solid rgba(255,255,255,0.05);
+}
+
+.box h3{
+color:#38bdf8;
+font-size:14px;
+margin-bottom:4px;
+}
+
+.box p{
+font-size:12px;
+color:#cbd5f5;
+}
+
+/* BUTTON */
+
+.join-btn{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+text-decoration:none;
+padding:16px;
+border-radius:45px;
+font-size:19px;
+font-weight:600;
+color:white;
+margin:30px 0;
+
+background:linear-gradient(270deg,#22c55e,#06b6d4,#22c55e);
+background-size:400% 400%;
+
+animation:gradientMove 4s ease infinite, popup 1.8s infinite;
+
+box-shadow:0 0 20px rgba(34,197,94,0.6);
+}
+
+.join-btn img{
+width:24px;
+height:24px;
+}
+
+/* ANIMATIONS */
+
+@keyframes gradientMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+@keyframes popup{
+0%{transform:scale(1);}
+50%{transform:scale(1.08);}
+100%{transform:scale(1);}
+}
+
+/* FLOAT BUTTON */
+
+.telegram-float{
+position:fixed;
+bottom:25px;
+right:20px;
+width:60px;
+height:60px;
+background:#06b6d4;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+box-shadow:0 0 15px rgba(6,182,212,0.6);
+z-index:999;
+animation:floatGlow 2s infinite alternate;
+}
+
+.telegram-float img{
+width:30px;
+height:30px;
+}
+
+@keyframes floatGlow{
+from{
+box-shadow:0 0 10px rgba(6,182,212,0.6);
+transform:scale(1);
+}
+to{
+box-shadow:0 0 25px rgba(6,182,212,0.9);
+transform:scale(1.08);
+}
+}
+
+/* FOOTER */
+
+.footer{
+font-size:13px;
+margin-bottom:12px;
+}
+
+.footer span{
+color:#38bdf8;
+}
+
+.disclaimer{
+font-size:11px;
+color:#94a3b8;
+line-height:1.5;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+<div class="content">
+
+<div class="profile">
+<img src="pnmeena.jpg">
+</div>
+
+<h1>PANKAJ BHARDWAJ</h1>
+
+<div class="subtitle">JOIN OUR COMMUNITY</div>
+<div class="subtext">Only for serious members</div>
+
+<div class="features">
+
+<div class="box">
+<h3>📊 Market Insights</h3>
+<p>Clear trend direction</p>
+</div>
+
+<div class="box">
+<h3>🎓 Education</h3>
+<p>Professional training</p>
+</div>
+
+<div class="box">
+<h3>💎 Premium Setup</h3>
+<p>High probability setup</p>
+</div>
+
+<div class="box">
+<h3>📈 Consistent Growth</h3>
+<p>Long-term focus</p>
+</div>
+
+</div>
+
+<a href="https://telegram.me/+sm4_iJVA65Y5ZjFl" class="join-btn">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg">
+Join Telegram Now
+</a>
+
+<div class="footer">
+Ad managed by <span>Anna Group</span>
+</div>
+
+<div class="disclaimer">
+Disclaimer: This is not investment advice. Investments are subject to market risks. All information shared is for educational purposes only.
+</div>
+
+</div>
+</div>
+
+<a href="https://telegram.me/+sm4_iJVA65Y5ZjFl" class="telegram-float">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg">
+</a>
+
+</body>
+</html>
